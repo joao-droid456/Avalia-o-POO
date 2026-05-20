@@ -1,0 +1,15 @@
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.AssemblyInfoInputs.cache
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.AssemblyInfo.cs
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.csproj.CoreCompileInputs.cache
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.sourcelink.json
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\bin\Debug\net8.0\exercicios poo 20-5.exe
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\bin\Debug\net8.0\exercicios poo 20-5.deps.json
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\bin\Debug\net8.0\exercicios poo 20-5.runtimeconfig.json
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\bin\Debug\net8.0\exercicios poo 20-5.dll
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\bin\Debug\net8.0\exercicios poo 20-5.pdb
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.dll
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\refint\exercicios poo 20-5.dll
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.pdb
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\exercicios poo 20-5.genruntimeconfig.cache
+C:\Users\491663624\Downloads\js 16-3-26\exercicios poo 20-5\obj\Debug\net8.0\ref\exercicios poo 20-5.dll
